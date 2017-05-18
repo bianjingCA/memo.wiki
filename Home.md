@@ -166,3 +166,7 @@ $ activator run
 ```
 $ activator flywayMigrate
 ```
+
+```
+$ activator flywayRepair
+```
