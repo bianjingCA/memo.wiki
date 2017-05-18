@@ -191,7 +191,7 @@ server {
 ......
 ```
 
-### Create new conf file
+### Create new conf file [参考](http://d.hatena.ne.jp/the-otakky/20120429/1335713110)
 ```
 $ sudo  /etc/nginx/conf.d/instagram.conf 
 ```
