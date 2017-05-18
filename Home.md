@@ -158,8 +158,56 @@ $ activator run
 ```
 
 
+----
+#### nginxインストール
+```
+$ sudo apt-get update
+$ sudo apt-get install nginx
+```
 
+### Change nginx setting file
+```
+$ sudo vim /etc/nginx/sites-available/default
+```
 
+```
+......
+# file but keep this around for reference. Or just disable in sites-enabled.
+#
+# Please see /usr/share/doc/nginx-doc/examples/ for more detailed examples.
+##
+
+server {
+#       listen 80 default_server;    <------  コメントアウト!!!!
+        listen [::]:80 default_server ipv6only=on;
+
+        root /usr/share/nginx/html;
+        index index.html index.htm;
+
+        # Make site accessible from http://localhost/
+        server_name localhost;
+
+        location / {
+......
+```
+
+### Create new conf file
+```
+$ sudo  /etc/nginx/conf.d/instagram.conf 
+```
+
+```
+server {
+    listen 80;
+
+    access_log /var/log/nginx/access.log;
+    error_log  /var/log/nginx/error.log;
+
+    location / {
+        proxy_pass  http://localhost:9000;
+    }
+}
+```
 
 =======
 
