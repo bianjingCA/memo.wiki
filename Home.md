@@ -91,6 +91,18 @@ $ env | grep PATH
 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/home/bian_jing/Activator/activator-1.3.7-minimal
 ```
 
+----
+```
+Add the activator script to your PATH and execute Activator
+
+$ cd /opt/activator
+$ export PATH=$PATH:/opt/activator
+$ source ~/.bashrc
+$ chmod a+x activator
+$ ./activator
+```
+----
+
 ### 新規プロジェクトの作成
 ```
 $ mkdir sampleapp
