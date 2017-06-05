@@ -1,3 +1,6 @@
+※ If you don't want the https access, please pass the step of certification. http access doesn't need certification!
+
+
 # STEP1: [freenom.com](https://my.freenom.com/clientarea.php) からドメインを取る。
 <img src="https://cloud.githubusercontent.com/assets/26864844/26477235/19b56286-41ff-11e7-99ff-77fb47c65832.png" width="813" height="500" />
 
